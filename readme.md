@@ -182,6 +182,3 @@ All configuration is handled in the `.env` file. Here are the most important var
 
 This tool is for personal use to assist in the job application process. Always review drafted emails for accuracy and professionalism before sending. The author is not responsible for any emails sent or opportunities missed.
 
-## License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
